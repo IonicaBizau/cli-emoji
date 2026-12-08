@@ -35,6 +35,7 @@ Command arguments:
   <emoji>  The emoji name (e.g. tada).
 
 Options:
+  -l, --list     Lists all the supported emoji names.
   -h, --help     Displays this help.
   -v, --version  Displays version information.
 
