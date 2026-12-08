@@ -12,6 +12,15 @@ new Tilda(`${__dirname}/../package.json`, {
           , desc: "The emoji name (e.g. tada)."
         }
     ]
-}).main(action => {
+}).option([
+    {
+        opts: ["list", "l"]
+      , desc: "Lists all the supported emoji names."
+      , handler: () => {
+            console.log(cliEmoji.list.join("\n"));
+            process.exit(0);
+        }
+    }
+]).main(action => {
     cliEmoji(action.args.emoji, (err, data) => { console.log(err || data); });
 });
